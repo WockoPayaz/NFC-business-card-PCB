@@ -9,8 +9,8 @@ R1	47 Ω resistor	0603	1
 C1	220 nF capacitor	0603	1
 D1	Yellow LED	0805	1
 
-<img src="images/1" width="50%">
-<img src="images/2" width="50%">
-<img src="images/3" width="50%">
-<img src="images/4" width="50%">
-<img src="images/5" width="50%">
+<img src="images/1.png" width="50%">
+<img src="images/2.png" width="50%">
+<img src="images/3.png" width="50%">
+<img src="images/4.png" width="50%">
+<img src="images/5.png" width="50%">
